@@ -2205,6 +2205,21 @@ Court identifiers
             <category>DE</category>
             <url>https://www.handelsregister.de/rp_web/welcome.xhtml</url>
         </codelist-item>
+        <codelist-item public-database="1" status="active">
+            <code>DE-EKRN</code>
+            <name>
+                <narrative>EKRN, Transparency Register - Germany</narrative>
+            </name>
+            <description>
+                <narrative>The EKRN (einheitliche und kontinuierliche Rechtseinheitsnummer or "unified and continuous legal entity number") is issued to legal entities which have to disclose their beneficial ownership under German law. This includes: legal entities under private law (e.g. GmbH, AG), registered partnerships (e.g. KG, GmbH &amp; Co. KG), some associations, trusts and foundations.
+
+The EKRN is issued by the Transparenzregister to identify a legal entity. The EKRN always begins with "DE" and is supplemented by 12 digits.
+
+To look up entity information, there is no public URL. Users must have 'legitimate interest' and an authorised account.</narrative>
+            </description>
+            <category>DE</category>
+            <url>https://www.transparenzregister.de/hilfe-center</url>
+        </codelist-item>
         <codelist-item public-database="0" status="active">
             <code>DJ-COA</code>
             <name>
