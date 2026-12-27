@@ -115,7 +115,7 @@
                 <narrative xml:lang="fr">bulgare</narrative>
             </name>
         </codelist-item>
-        <codelist-item>
+        <codelist-item status="withdrawn">
             <code>bh</code>
             <name>
                 <narrative>Bihari languages</narrative>
@@ -265,8 +265,8 @@
         <codelist-item>
             <code>el</code>
             <name>
-                <narrative>Greek, Modern (1453-)</narrative>
-                <narrative xml:lang="fr">grec moderne (après 1453)</narrative>
+                <narrative>Modern Greek (1453-)</narrative>
+                <narrative xml:lang="fr">grec moderne (1453-)</narrative>
             </name>
         </codelist-item>
         <codelist-item>
@@ -790,14 +790,14 @@
         <codelist-item>
             <code>nb</code>
             <name>
-                <narrative>Bokmål, Norwegian; Norwegian Bokmål</narrative>
+                <narrative>Norwegian Bokmål</narrative>
                 <narrative xml:lang="fr">norvégien bokmål</narrative>
             </name>
         </codelist-item>
         <codelist-item>
             <code>nd</code>
             <name>
-                <narrative>Ndebele, North; North Ndebele</narrative>
+                <narrative>North Ndebele</narrative>
                 <narrative xml:lang="fr">ndébélé du Nord</narrative>
             </name>
         </codelist-item>
@@ -825,8 +825,8 @@
         <codelist-item>
             <code>nn</code>
             <name>
-                <narrative>Norwegian Nynorsk; Nynorsk, Norwegian</narrative>
-                <narrative xml:lang="fr">norvégien nynorsk; nynorsk, norvégien</narrative>
+                <narrative>Norwegian Nynorsk</narrative>
+                <narrative xml:lang="fr">norvégien nynorsk</narrative>
             </name>
         </codelist-item>
         <codelist-item>
@@ -839,7 +839,7 @@
         <codelist-item>
             <code>nr</code>
             <name>
-                <narrative>Ndebele, South; South Ndebele</narrative>
+                <narrative>South Ndebele</narrative>
                 <narrative xml:lang="fr">ndébélé du Sud</narrative>
             </name>
         </codelist-item>
@@ -860,8 +860,8 @@
         <codelist-item>
             <code>oc</code>
             <name>
-                <narrative>Occitan (post 1500); Provençal</narrative>
-                <narrative xml:lang="fr">occitan (après 1500); provençal</narrative>
+                <narrative>Occitan (post 1500)</narrative>
+                <narrative xml:lang="fr">occitan (après 1500)</narrative>
             </name>
         </codelist-item>
         <codelist-item>
